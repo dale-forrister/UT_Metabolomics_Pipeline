@@ -138,7 +138,7 @@ UT_Metabolomics_Pipeline/
 
 ## Roadmap
 
-Working today (run step-by-step as documented):
+**Working today** (run step-by-step as documented):
 
 - ✔ Conversion — automatic daily converter **and** manual CSV
 - ✔ Metadata validation + MZmine batch generation from a sample sheet
@@ -146,11 +146,31 @@ Working today (run step-by-step as documented):
 - ✔ SIRIUS annotation, including resumable at-scale batch processing
 - ✔ DreaMS spectral embeddings
 
-Planned:
+### Next: a Snakemake workflow
 
-- ◻ **Snakemake** wrapper — one command from sample sheet to results, with memory-aware scheduling
-- ◻ Small demo dataset + a CI `--dry-run` check
-- ◻ Downstream **eCOMET** (R) handoff for statistics, plots, and figures
+Wrap the (already proven) post-conversion pipeline so a student runs it from a **config + sample
+sheet with one command**, getting automatic ordering, resume-on-failure, and safe memory scheduling.
+
+**Scope & design (decided):**
+
+- Starts **after conversion** — mzML → build MZmine batch → MZmine → split MGF → SIRIUS → merge. Conversion stays in [`ms_auto_converter`](https://github.com/dale-forrister/ms_auto_converter).
+- **Pre-flight (interactive):** validate metadata · resource/UV advisor (prints a memory recommendation, or "reconvert MS-only") · SIRIUS login.
+- **`onstart` gates:** SIRIUS-login check + tool-version check, with clear printed errors.
+- **Tools pinned by absolute path** to exact versions (MZmine 4.10.90, SIRIUS 6.5.4) — PATH is never trusted.
+- **`resources: mem_mb`** so memory-heavy steps serialize automatically (no node OOM).
+- **Config flags:** embeddings mode (off / in-MZmine / GPU), blank subtraction, run SIRIUS, noise floor, heap/cores.
+
+**Build milestones (next steps):**
+
+- ◻ **M1 — skeleton:** `workflow/` (Snakefile + `config.yaml` + sample schema); rules build_batch → MZmine → split → SIRIUS → merge; proven on one finished student project (POD-only).
+- ◻ **M2 — safe scheduling:** `resources: mem_mb` serialization + multi-project; `onstart` login/version gates.
+- ◻ **M3 — pre-flight advisor:** reads `samples.tsv` → sample count, file size, UV check → memory recommendation / reconvert warning; optional `--write` into config.
+- ◻ **M4 — config flags:** embeddings (incl. GPU stub), blank subtraction, run-SIRIUS, noise floor wired to the rules.
+- ◻ **M5 — portability:** per-rule conda/container envs (`--use-conda`) so it runs off-POD; config holds per-cluster paths. (Snakemake also supports a SLURM profile for scheduler-based clusters without changing the rules.)
+- ◻ **M6 — tests + CI:** tiny demo dataset + GitHub Actions `--dry-run`/`--lint` badge + a `--dag` diagram.
+- ◻ **M7 (optional):** GPU embeddings rule on the AMD Pod (note: AMD GPU = ROCm PyTorch build), and a DreaMS / **eCOMET** (R) downstream handoff for statistics, plots and figures.
+
+**Also open (repo cleanup):** MIT `LICENSE` + `CITATION.cff`; retire the stale `software/msconvert/` copy; fix the Table-of-Contents links in docs Parts 1/3/4/5.
 
 ## Acknowledgments & citation
 
