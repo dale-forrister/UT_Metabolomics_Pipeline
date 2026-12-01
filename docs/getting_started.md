@@ -9,35 +9,35 @@ For storage, conda, and `rclone` details see [Overview of Resources](overview_of
 
 ## 1. Get a POD account
 
-The pipeline runs on the UT Austin **BRCF POD** cluster (Biomedical Research Computing Facility).
-Request an account and read the access policy here:
+The pipeline runs on the UT Austin **BRCF POD** cluster, operated by the Research Computing
+Task Force (RCTF). Access is controlled by a BRCF (RCTF) account. Creating an account does
+**not** by itself grant POD access — the lab's resources are granted by a POD account manager,
+so **you must ask Dale Forrister (Sedio lab) to approve your access**.
 
-- UT wiki: [POD Resources and Access](https://cloud.wikis.utexas.edu/wiki/spaces/RCTFusers/pages/31976509/POD+Resources+and+Access)
-- Local copy in this repo: [`RCTFusers-POD Resources and Access.pdf`](../RCTFusers-POD%20Resources%20and%20Access-070326-032618.pdf)
+Steps (the BRCF [POD Accounts](https://cloud.wikis.utexas.edu/wiki/x/2ernAQ) page is the
+authoritative source):
 
-Ask a lab admin (Dale) to add you to the **`Sedio`** group so you can read/write `/stor/work/Sedio`.
+1. From the **UT campus network or the UT VPN** — the request site is not reachable otherwise —
+   open the [RCTF account request site](https://rctf-account-request.icmb.utexas.edu/cqb/) and
+   submit the **New Account Request** form.
+2. Under **Your Affiliation**, select your PI (the **Sedio** lab) so the request is routed to the
+   lab's POD account manager for approval.
+3. Once approved you'll have access to `/stor/work/Sedio`; check your granted resources any time
+   by logging in to the Account Management page on the same site.
+
+For how to connect once you have access, see the UT RCTFusers wiki
+[POD Resources and Access](https://cloud.wikis.utexas.edu/wiki/spaces/RCTFusers/pages/31976509/POD+Resources+and+Access)
+(UT login required).
 
 ## 2. Connect to a node
 
 Two ways in:
 
-- **Browser (easiest):** POD OnDemand portal, or one of the login endpoints below.
+- **Browser (easiest):** the POD OnDemand portal.
 - **SSH / VS Code Remote-SSH:** connect to a compute node directly (good for running the pipeline).
 
-<details>
-<summary>Login endpoints & compute nodes</summary>
-
-Endpoints:
-- https://rentcomp01.ccbb.utexas.edu/
-- https://rentcomp02.ccbb.utexas.edu/
-- https://rentcomp03.ccbb.utexas.edu/
-
-Compute nodes:
-- `rentcomp01.ccbb.utexas.edu` — 72 threads, 754 GB RAM
-- `rentcomp02.ccbb.utexas.edu` — 72 threads, 251 GB RAM
-- `rentcomp03.ccbb.utexas.edu` — 112 threads, 754 GB RAM
-
-</details>
+The current login endpoints, OnDemand URL, and compute-node specs are listed on the UT
+RCTFusers wiki (login required) — see the *POD Resources and Access* link above.
 
 ## 3. Know your storage
 

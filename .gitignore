@@ -28,5 +28,13 @@ overnight_state.json
 # ---- Proprietary: in-house spectral libraries live on POD, not in git ----
 resources/libraries/*.json
 
+# ---- Credentials / machine config (never commit) ----
+*.mzuser
+rclone.conf
+.config/rclone/
+
+# ---- Snakemake run state ----
+.snakemake/
+
 # ---- OS ----
 .DS_Store
