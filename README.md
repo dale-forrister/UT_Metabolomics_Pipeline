@@ -8,8 +8,7 @@ samples; the pipeline converts the raw instrument files, detects and groups feat
 samples, builds molecular networks, and annotates the features with **SIRIUS** (and, optionally,
 **DreaMS** spectral embeddings).
 
-This repo provides detailed documentation for how it can be deployed and used to process metabolomics datasets  processed  in the Sedio_Lab or more generally at UT Austin's Biological Mass Spectrometry Facility.   
-The [`docs/`](docs/) walkthroughs provide more details for each step.  
+The whole post-conversion pipeline runs from **one metadata sheet and a config file** with a single command — see [Run your own data](#run-your-own-data). It is used to process metabolomics datasets in the Sedio Lab and, more generally, at UT Austin's Biological Mass Spectrometry Facility.   
 
 Most steps run on the UT Biomedical Research Computing Facility (BRCF) Rental Pod, and a Sedio-group account is required. See the BRCF user wiki and [Getting Started](docs/getting_started.md) to learn how to connect and set up your environment.
 
@@ -34,15 +33,15 @@ The numbered steps match the diagram above.
 
 | # | Step | Tool (version) | Output | Learn more |
 |---|---|---|---|---|
-| **1** | Submit sample & build the metadata sheet | UT Biological Mass Spec Facility (Thermo Orbitrap) · `check_metadata.py` | validated sample sheet | [Part 1 — Metadata](docs/metabolomics_pipeline_part_1.md) |
+| **1** | Submit sample & build the metadata sheet | UT Biological Mass Spec Facility (Thermo Orbitrap) · `check_metadata.py` | validated sample sheet | [Sample sheet](#what-you-provide-the-sample-sheet) |
 | **2** | Convert RAW → mzML | MS_Autoconverter (nightly) or manual CSV · MSConvert / ProteoWizard | MS-only `.mzML` | [ms_auto_converter repo ↗](https://github.com/dale-forrister/ms_auto_converter) |
-| **3** | Feature processing | MZmine 4.10.90 (+ Sedio-Lab mzbatch template) | quant table, molecular networks, GNPS & SIRIUS exports | [Part 3 — MZmine](docs/metabolomics_pipeline_part_3.md) |
-| **4** | Structural annotation | SIRIUS 6.5.4 (CSI:FingerID, CANOPUS) | formulas, structures, fingerprints, compound classes | [Part 4 — SIRIUS & DreaMS](docs/metabolomics_pipeline_part_4.md) |
+| **3** | Feature processing | MZmine 4.10.90 (+ Sedio-Lab mzbatch template) | quant table, molecular networks, GNPS & SIRIUS exports | [Batch templates](resources/mzbatch/README.md) |
+| **4** | Structural annotation | SIRIUS 6.5.4 (CSI:FingerID, CANOPUS) | formulas, structures, fingerprints, compound classes | [Run your own data](#run-your-own-data) |
 | **5** | Ecometabolomic analysis | eCOMET (R package) | diversity & enrichment statistics, plots | [eCOMET package ↗](https://github.com/phytoecia/eCOMET) |
 
 Also in the pipeline: **MS2Deepscore / DreaMS** molecular networking (optional; can run
 GPU-accelerated for large datasets — the "AMD Pod" in the diagram), **SIRIUS at scale** (chunked,
-resumable; see [Part 5](docs/metabolomics_pipeline_part_5.md)), and **GNPS / FBMN** export. Built with
+resumable; run automatically by the workflow), and **GNPS / FBMN** export. Built with
 **rclone**, **Python 3** + pandas — all pre-installed on POD, nothing to install.
 
 ## What you provide: the sample sheet
@@ -64,7 +63,7 @@ filename instead.)
   ([ms_auto_converter](https://github.com/dale-forrister/ms_auto_converter)) converts new instrument
   files automatically each night and syncs them to Box. When you need to convert your own data, or
   the auto-converter is down, run it manually from a CSV. Both paths, and the three conversion
-  presets, are documented in **[Part 2](docs/metabolomics_pipeline_part_2.md)**.
+  presets, are documented in [`ms_auto_converter`](https://github.com/dale-forrister/ms_auto_converter).
 - **MZmine batch updater** (`update_mzmine_batch.py`) — you don't hand-edit MZmine batch files. The
   updater takes your metadata sheet and fills the sample list, blank-subtraction groups, and output
   names into a **batch template**, producing a run-ready `.mzbatch`.
@@ -81,99 +80,147 @@ filename instead.)
 - **SIRIUS at scale** (`code/sirius_batch_processing/`) — splits the SIRIUS MGF into chunks and runs
   them resumably, for projects too large to do in one pass.
 
-## Quickstart
+## Run your own data
 
-> Condensed path for someone with a POD account and a sample sheet. Full detail in [`docs/`](docs/).
+The whole post-conversion pipeline is driven by **one metadata sheet and one config file**. You
+don't run MZmine or SIRIUS by hand — a Snakemake workflow (`workflow/`, launched by `run.sh`) does
+every step in order, resuming on failure and scheduling the memory-heavy steps one at a time.
+
+**Before you start:** a POD account with Sedio-group access
+([Getting Started](docs/getting_started.md)); your raw files already converted to `.mzML` (the
+nightly [ms_auto_converter](https://github.com/dale-forrister/ms_auto_converter) does this, or
+convert manually); and a one-time SIRIUS login on the node (the run checks it for you):
 
 ```bash
-PY=/stor/work/Sedio/conda_envs/mzmine_processing/bin/python
-MZMINE=/stor/work/Sedio/software/mzmine_41090/bin/mzmine
-
-# 1. Validate the sample sheet (checks Sample_Type, Full_path, blanks, that every file exists)
-$PY code/mzmine_processing/check_metadata.py my_samples.tsv
-
-# 2. Build a run-ready MZmine batch from the metadata + the default template
-$PY code/mzmine_processing/update_mzmine_batch.py \
-    --mzbatch    resources/mzbatch/UT_orbitrap_pos_normal_v1.mzbatch \
-    --metadata   my_samples.tsv \
-    --output_dir my_project/mzmine_out \
-    --project_name MyProject \
-    --path_col   Full_path \
-    --library    /path/to/UT_Austin_in_house_V3_mixRT.json      # see resources/libraries/README.md
-
-# 3. Run MZmine (one project at a time — see the warning below)
-_JAVA_OPTIONS=-Xmx48G $MZMINE -b my_project/mzmine_out/MyProject.mzbatch -user <you>.mzuser
-
-# 4. SIRIUS on the *_sirius.mgf  (see docs/metabolomics_pipeline_part_5.md)
-$PY code/sirius_batch_processing/split_mgf_randomized.py -i my_project/mzmine_out/MyProject_sirius.mgf ...
-bash   code/sirius_batch_processing/run_sirius_batches.sh ...
+conda activate /stor/work/Sedio/conda_envs/sirius622
+sirius login -u <you>@utexas.edu -p
 ```
 
-> ⚠️ **Run heavy steps one at a time.** MZmine and SIRIUS memory-map large data; several concurrent
-> `-Xmx48G` jobs will exhaust the node's memory. Process projects sequentially.
+**1. Write your sample sheet** — a `.tsv`/`.csv`, one row per injection, with at least `Sample_Type`
+and `Full_path` (see [What you provide](#what-you-provide-the-sample-sheet)).
+
+**2. Point the config at it** — edit the per-run block at the top of
+[`workflow/config/config.yaml`](workflow/config/config.yaml):
+
+```yaml
+project_name: MyProject
+metadata:     /stor/work/Sedio/user_directories/<EID>/MyProject/metadata/samples.tsv
+outdir:       /stor/work/Sedio/user_directories/<EID>/MyProject
+path_col:     Full_path      # the column holding each .mzML path
+run_sirius:   true           # false = stop after MZmine (feature table + sirius.mgf)
+```
+
+The batch template and spectral library are lab defaults — the validated
+[`UT_orbitrap_pos_normal_v1.mzbatch`](resources/mzbatch/README.md) (use
+`UT_orbitrap_pos_large_v1.mzbatch` for very large projects). Everything below `tools:` in the
+config is pinned once by the lab and rarely changes.
+
+**3. Run it:**
+
+```bash
+bash run.sh -n      # dry run: shows the plan, validates the sheet, checks tools + SIRIUS login
+bash run.sh         # go
+```
+
+`run.sh` builds the MZmine batch from your sheet, runs MZmine, splits the SIRIUS MGF, runs SIRIUS
+resumably, and merges the fingerprints — writing everything under your `outdir` (`mzmine_out/`,
+`sirius_out/`, `logs/`). If a step fails, fix it and re-run `bash run.sh`: finished steps are
+skipped. MZmine and SIRIUS are scheduled **one at a time** so concurrent `-Xmx48G` jobs never
+exhaust the shared node.
+
+> To see the exact commands without running them, `bash run.sh -n -p`. The underlying step scripts
+> live in [`code/`](code/) and are called by the workflow's rules.
+
+## Changing settings or the batch template
+
+Two kinds of change, two places to make them.
+
+**Run-level knobs — edit `workflow/config/config.yaml`.** Most per-project choices are already config
+fields, no code required: `run_sirius` (stop after MZmine), the spectral `library`, `heap`/`cores`,
+`max_features` (SIRIUS chunk size), `limits.max_files` / `allow_large` (the >250-file memory guard),
+and the optional Box `backup`.
+
+**MZmine processing — edit the batch template.** The feature-finding parameters and *which steps run*
+(mass detection, resolver, alignment, blank subtraction, networking, …) live in the `.mzbatch`, not
+the config. To change them:
+
+1. Open the current template in the **MZmine GUI** (Batch mode → load
+   `resources/mzbatch/UT_orbitrap_pos_normal_v1.mzbatch`), change parameters or add/remove steps, and
+   **save it as a new, versioned file** — don't overwrite the validated one — e.g.
+   `resources/mzbatch/UT_orbitrap_pos_normal_v2.mzbatch`.
+2. Point the run at it: set `resources.mzbatch_template:` in the config (for a one-off, that's the
+   only line you change). The large-project batch is simply a different template.
+
+**What the updater needs from a template.** Before each run, `update_mzmine_batch.py` edits a copy of
+the template *by module*, so a custom template keeps working as long as it still contains the steps
+it touches:
+
+- **Raw-data import** — the updater fills in your sample list and the generated metadata file. Keep
+  this step (it's the first one).
+- **Spectral library import** — set from the config `library`. Remove the step for no library
+  annotation; keep it to use one.
+- **Blank subtraction** — optional. To **drop blank removal**, delete that step in the GUI and the
+  updater simply skips it. To **keep** it, leave its *Blank/Control raw data files* set to
+  **“By metadata”** so it keys off the `Sample_Type = Blank` rows in your sheet (the updater warns if
+  it's set any other way).
+- **Molecular networking** (MS2Deepscore / DreaMS) — optional; present in the normal template, absent
+  in the large one. Model-file paths are handled automatically for this POD.
+- **Exports** — every output filename is relocated into your `outdir` and renamed to `project_name`
+  automatically; you never edit these.
+
+Any leftover `/Users/…` or `C:\…` paths from a template saved on a laptop are flagged at the end of
+the batch-build step (fix via the config `library`/paths, or `--path-sub OLD::NEW`).
+
+How the default templates were chosen — and how to re-validate your own — is in the
+[batch-validation repo](https://github.com/dale-forrister/UT_Metabolomics_Pipeline_Batch_Validation)
+(see [`resources/mzbatch/README.md`](resources/mzbatch/README.md)).
 
 ## Documentation
 
+This README is the guide to running the pipeline. Two companion pages cover the POD environment:
+
 | Guide | Covers |
 |---|---|
-| [Getting Started](docs/getting_started.md) | account, login, first connection, storage |
-| [Part 1 — Metadata & UPLC setup](docs/metabolomics_pipeline_part_1.md) | the sample sheet, run layout |
-| [Part 2 — RAW → mzML (MSConvert)](docs/metabolomics_pipeline_part_2.md) | auto-converter, manual CSV, the 3 presets |
-| [Part 3 — MZmine processing](docs/metabolomics_pipeline_part_3.md) | feature finding, networking, exports |
-| [Part 4 — SIRIUS & DreaMS](docs/metabolomics_pipeline_part_4.md) | structural annotation, embeddings |
-| [Part 5 — SIRIUS at scale](docs/metabolomics_pipeline_part_5.md) | chunked, resumable batch runs |
-| [Overview of Resources](docs/overview_of_resources.md) | POD storage, conda, rclone, cheat-sheets |
+| [Getting Started](docs/getting_started.md) | POD account, connecting, the group directory, rclone + conda setup |
+| [Overview of Resources](docs/overview_of_resources.md) | POD storage, backups, conda, rclone — deeper reference |
+
+Conversion (RAW → mzML) lives in [ms_auto_converter](https://github.com/dale-forrister/ms_auto_converter);
+the validated MZmine batch templates and how they were chosen are in the
+[batch-validation repo](https://github.com/dale-forrister/UT_Metabolomics_Pipeline_Batch_Validation).
 
 ## Repository layout
 
 ```
 UT_Metabolomics_Pipeline/
 ├── README.md
+├── run.sh                         ← one-command launcher (calls Snakemake)
+├── workflow/                      ← Snakemake pipeline: Snakefile, config.yaml, POD profile, preflight
 ├── code/
 │   ├── mzmine_processing/         ← check_metadata.py, update_mzmine_batch.py
 │   ├── sirius_batch_processing/   ← split → run → merge SIRIUS at scale
 │   └── Example_UV_VIS_extraction.R
 ├── resources/
-│   ├── mzbatch/                   ← versioned MZmine batch template(s)
+│   ├── mzbatch/                   ← validated MZmine batch templates (normal + large)
 │   └── libraries/                 ← spectral libraries (on POD, not in git — see its README)
-└── docs/                          ← the numbered walkthroughs above
+└── docs/                          ← Getting Started + Overview of Resources (POD environment)
 ```
 
 ## Roadmap
 
-**Working today** (run step-by-step as documented):
+**Working today** — one command (`bash run.sh`) runs the whole post-conversion pipeline from a
+sample sheet + config: metadata validation, MZmine batch generation, MZmine feature finding /
+grouping / molecular networking (cosine, MS2Deepscore, DreaMS), and SIRIUS annotation (resumable, at
+scale) — with automatic ordering, resume-on-failure, and memory-safe scheduling (heavy steps never
+run concurrently). Tools are pinned to exact versions by absolute path, and an `onstart` pre-flight
+validates the sheet and checks the tools + SIRIUS login. Conversion (RAW → mzML) runs separately in
+[`ms_auto_converter`](https://github.com/dale-forrister/ms_auto_converter).
 
-- ✔ Conversion — automatic daily converter **and** manual CSV
-- ✔ Metadata validation + MZmine batch generation from a sample sheet
-- ✔ MZmine feature finding, grouping, and molecular networking (cosine, MS2Deepscore, DreaMS)
-- ✔ SIRIUS annotation, including resumable at-scale batch processing
-- ✔ DreaMS spectral embeddings
+**Next:**
 
-### Next: a Snakemake workflow
-
-Wrap the (already proven) post-conversion pipeline so a student runs it from a **config + sample
-sheet with one command**, getting automatic ordering, resume-on-failure, and safe memory scheduling.
-
-**Scope & design (decided):**
-
-- Starts **after conversion** — mzML → build MZmine batch → MZmine → split MGF → SIRIUS → merge. Conversion stays in [`ms_auto_converter`](https://github.com/dale-forrister/ms_auto_converter).
-- **Pre-flight (interactive):** validate metadata · resource/UV advisor (prints a memory recommendation, or "reconvert MS-only") · SIRIUS login.
-- **`onstart` gates:** SIRIUS-login check + tool-version check, with clear printed errors.
-- **Tools pinned by absolute path** to exact versions (MZmine 4.10.90, SIRIUS 6.5.4) — PATH is never trusted.
-- **`resources: mem_mb`** so memory-heavy steps serialize automatically (no node OOM).
-- **Config flags:** embeddings mode (off / in-MZmine / GPU), blank subtraction, run SIRIUS, noise floor, heap/cores.
-
-**Build milestones (next steps):**
-
-- ◻ **M1 — skeleton:** `workflow/` (Snakefile + `config.yaml` + sample schema); rules build_batch → MZmine → split → SIRIUS → merge; proven on one finished student project (POD-only).
-- ◻ **M2 — safe scheduling:** `resources: mem_mb` serialization + multi-project; `onstart` login/version gates.
-- ◻ **M3 — pre-flight advisor:** reads `samples.tsv` → sample count, file size, UV check → memory recommendation / reconvert warning; optional `--write` into config.
-- ◻ **M4 — config flags:** embeddings (incl. GPU stub), blank subtraction, run-SIRIUS, noise floor wired to the rules.
-- ◻ **M5 — portability:** per-rule conda/container envs (`--use-conda`) so it runs off-POD; config holds per-cluster paths. (Snakemake also supports a SLURM profile for scheduler-based clusters without changing the rules.)
-- ◻ **M6 — tests + CI:** tiny demo dataset + GitHub Actions `--dry-run`/`--lint` badge + a `--dag` diagram.
-- ◻ **M7 (optional):** GPU embeddings rule on the AMD Pod (note: AMD GPU = ROCm PyTorch build), and a DreaMS / **eCOMET** (R) downstream handoff for statistics, plots and figures.
-
-**Also open (repo cleanup):** MIT `LICENSE` + `CITATION.cff`; retire the stale `software/msconvert/` copy; fix the Table-of-Contents links in docs Parts 1/3/4/5.
+- ◻ **Portability** — per-rule conda/container envs (`--use-conda`) so it runs off-POD; a SLURM profile for scheduler clusters (no rule changes needed).
+- ◻ **Tests + CI** — a tiny demo dataset + GitHub Actions `--dry-run` / `--lint` and a `--dag` diagram.
+- ◻ **GPU embeddings** on the AMD Pod (ROCm PyTorch build), plus a DreaMS / **eCOMET** (R) downstream handoff for statistics, plots, and figures.
+- ◻ **Repo housekeeping** — MIT `LICENSE` + `CITATION.cff`; retire the stale `software/msconvert/` copy.
 
 ## Acknowledgments & citation
 

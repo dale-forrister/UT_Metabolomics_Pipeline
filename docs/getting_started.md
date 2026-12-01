@@ -125,5 +125,5 @@ See [Overview of Resources](overview_of_resources.md#using-conda) for the full c
 
 ## 6. Next step
 
-You're set up. Go to **[Part 1: Sample metadata and UPLC run setup](metabolomics_pipeline_part_1.md)**
-and follow Parts 1→5 in order, or use the quickstart in the [main README](../README.md).
+You're set up. Head to the **[main README → Run your own data](../README.md#run-your-own-data)** to
+process your first dataset from a sample sheet and config.

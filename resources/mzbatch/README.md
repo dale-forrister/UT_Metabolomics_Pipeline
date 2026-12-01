@@ -3,7 +3,7 @@
 Validated MZmine **4.10.90** batch templates for the lab's Orbitrap, positive-mode UPLC-MS
 method. You don't hand-edit these — `code/mzmine_processing/update_mzmine_batch.py` fills in your
 sample list, library, model paths, and output names to produce a run-ready project batch (see the
-[main README](../../README.md) quickstart and [Part 3](../../docs/metabolomics_pipeline_part_3.md)).
+[main README](../../README.md#run-your-own-data) and its *Changing settings or the batch template* section).
 
 | Template | Use when | Processing |
 |---|---|---|

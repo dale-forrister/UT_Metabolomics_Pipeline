@@ -8,7 +8,7 @@
 #   script with a filtered chunk list (see --chunks below).
 #
 # Requires: conda env sirius622 active, and `sirius login` already run in
-# this shell (see docs/metabolomics_pipeline_part_5.md).
+# this shell. Normally invoked by the Snakemake workflow (see the main README).
 #
 # Usage:
 #   ./run_sirius_batches.sh \
