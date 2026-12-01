@@ -68,10 +68,13 @@ filename instead.)
 - **MZmine batch updater** (`update_mzmine_batch.py`) — you don't hand-edit MZmine batch files. The
   updater takes your metadata sheet and fills the sample list, blank-subtraction groups, and output
   names into a **batch template**, producing a run-ready `.mzbatch`.
-- **Default batch template** (`resources/mzbatch/`) — a versioned MZmine template whose parameters
-  are tuned for the **lab's standard extraction and UPLC-MS protocol** (gradient + Orbitrap
-  settings). It is the default, but you can point the updater at an **alternate template**
-  (`--mzbatch <your_template>`) for a different method.
+- **Default batch template** (`resources/mzbatch/`) — versioned MZmine templates whose parameters
+  were **validated against standard cocktails** for the lab's Orbitrap positive-mode UPLC-MS method
+  ([validation repo](https://github.com/dale-forrister/UT_Metabolomics_Pipeline_Batch_Validation)).
+  `UT_orbitrap_pos_normal_v1.mzbatch` is the default; use `UT_orbitrap_pos_large_v1.mzbatch` for very
+  large projects (it drops the memory-heavy networking steps). Details in
+  [`resources/mzbatch/README.md`](resources/mzbatch/README.md). Point the updater at an
+  **alternate template** (`--mzbatch <your_template>`) for a different method.
 - **MS2Deepscore & DreaMS networking** — these run **inside the MZmine batch** as molecular-networking
   steps for normal-sized projects. For very large projects they can be computed **separately on a
   GPU** (they are the memory-heaviest steps) and merged back in.
@@ -91,7 +94,7 @@ $PY code/mzmine_processing/check_metadata.py my_samples.tsv
 
 # 2. Build a run-ready MZmine batch from the metadata + the default template
 $PY code/mzmine_processing/update_mzmine_batch.py \
-    --mzbatch    resources/mzbatch/r12_networking_libV3.mzbatch \
+    --mzbatch    resources/mzbatch/UT_orbitrap_pos_normal_v1.mzbatch \
     --metadata   my_samples.tsv \
     --output_dir my_project/mzmine_out \
     --project_name MyProject \

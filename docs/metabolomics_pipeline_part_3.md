@@ -38,7 +38,7 @@ and save the new batch file as <output_dir>/<project_name>.mzbatch.
 
 Required inputs
 
---mzbatch: Path to the standard/template MZmine batch file (e.g., the lab’s canonical .mzbatch).
+--mzbatch: Path to the template MZmine batch file. Use the lab's validated default `resources/mzbatch/UT_orbitrap_pos_normal_v1.mzbatch` (or `UT_orbitrap_pos_large_v1.mzbatch` for very large projects); see [`resources/mzbatch/README.md`](../resources/mzbatch/README.md).
 
 --metadata: TSV/CSV containing at least a column of RAW file paths (e.g., mzML_path or FilePath). Optional columns can mark blanks (e.g., Type = Blank).
 
@@ -50,8 +50,8 @@ Example command
 
 ```{bash}
 
-python /stor/work/Sedio/software/mzmine/update_mzmine_batch.py \
-  --mzbatch /stor/work/Sedio/software/mzmine/Sedio_Lab_mzmine_V4.mzbatch \
+python code/mzmine_processing/update_mzmine_batch.py \
+  --mzbatch resources/mzbatch/UT_orbitrap_pos_normal_v1.mzbatch \
   --metadata /stor/work/Sedio/UPLCMS_Data/POD_Pipeline_Demo_Data/DemoData_Carya/demo_caryaTRC_metadata.tsv \
   --output_dir /stor/work/Sedio/UPLCMS_Data/POD_Pipeline_Demo_Data/Mzmine_outputs/ \
   --project_name Ecomet_Interspecific_Demo

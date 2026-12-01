@@ -2,211 +2,211 @@
 <batch mzmine_version="4.10.90">
     <batchstep method="io.github.mzmine.modules.io.import_rawdata_all.AllSpectralDataImportModule" module_name="Import MS data" parameter_version="1">
         <parameter name="File names">
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C1_I12.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C1_I13.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C1_I14.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C1_I15.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C1_I16.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C1_I18.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C1_I19.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C1_I20.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C1_I21.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C1_I22.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C1_I23.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C1_I24.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C1_I28.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C1_I30.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C1_I4.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C1_I5.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C1_I6.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C1_I7.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C1_I8.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I11.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I12.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I13.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I14.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I15.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I18.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I19.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I20.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I21.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I22.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I23.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I24.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I28.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I29.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I30.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I4.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I5.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I6.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I7.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C2_I8.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I11.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I12.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I13.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I14.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I15.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I17.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I18.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I19.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I20.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I21.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I22.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I23.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I24.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I28.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I29.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I30.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I4.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I5.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I6.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I7.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C3_I8.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I11.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I12.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I13.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I14.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I16.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I17.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I18.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I19.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I20.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I21.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I22.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I23.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I24.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I28.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I29.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I4.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I5.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I6.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I7.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C4_I8.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I10.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I12.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I13.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I14.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I15.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I16.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I17.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I18.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I19.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I20.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I22.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I23.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I24.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I28.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I29.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I4.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I5.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I6.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I7.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S1_C5_I8.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C1_I12.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C1_I13.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C1_I14.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C1_I15.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C1_I16.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C1_I18.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C1_I19.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C1_I20.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C1_I21.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C1_I22.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C1_I23.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C1_I24.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C1_I28.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C1_I30.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C1_I4.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C1_I5.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C1_I6.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C1_I7.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C1_I8.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I10.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I11.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I12.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I13.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I14.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I15.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I18.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I19.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I20.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I21.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I22.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I23.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I24.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I28.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I29.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I30.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I4.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I5.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I6.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I7.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C2_I8.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I11.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I12.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I13.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I14.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I17.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I18.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I19.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I20.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I21.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I22.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I23.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I24.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I28.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I29.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I30.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I4.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I5.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I6.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I7.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C3_I8.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I11.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I12.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I13.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I14.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I16.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I17.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I18.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I19.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I20.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I21.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I22.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I23.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I24.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I28.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I29.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I4.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I5.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I6.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I7.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C4_I8.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I10.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I12.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I13.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I14.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I15.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I16.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I17.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I18.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I19.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I20.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I22.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I23.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I24.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I28.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I29.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I4.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I5.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I6.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I7.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/S2_C5_I8.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/Standard_BLK_I4_Cocktail.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/Standard_BLK_I4_Standards.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/Standard_BLK_I5.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/Standard_BLK_I7.mzML</file>
-            <file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/data/mzML/Standard_BLK_I8.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C1_I12.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C1_I13.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C1_I14.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C1_I15.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C1_I16.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C1_I18.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C1_I19.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C1_I20.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C1_I21.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C1_I22.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C1_I23.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C1_I24.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C1_I28.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C1_I30.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C1_I4.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C1_I5.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C1_I6.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C1_I7.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C1_I8.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I11.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I12.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I13.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I14.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I15.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I18.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I19.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I20.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I21.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I22.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I23.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I24.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I28.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I29.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I30.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I4.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I5.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I6.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I7.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C2_I8.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I11.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I12.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I13.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I14.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I15.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I17.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I18.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I19.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I20.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I21.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I22.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I23.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I24.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I28.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I29.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I30.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I4.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I5.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I6.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I7.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C3_I8.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I11.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I12.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I13.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I14.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I16.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I17.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I18.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I19.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I20.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I21.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I22.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I23.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I24.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I28.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I29.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I4.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I5.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I6.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I7.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C4_I8.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I10.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I12.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I13.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I14.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I15.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I16.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I17.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I18.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I19.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I20.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I22.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I23.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I24.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I28.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I29.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I4.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I5.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I6.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I7.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S1_C5_I8.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C1_I12.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C1_I13.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C1_I14.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C1_I15.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C1_I16.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C1_I18.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C1_I19.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C1_I20.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C1_I21.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C1_I22.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C1_I23.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C1_I24.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C1_I28.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C1_I30.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C1_I4.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C1_I5.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C1_I6.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C1_I7.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C1_I8.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I10.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I11.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I12.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I13.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I14.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I15.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I18.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I19.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I20.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I21.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I22.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I23.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I24.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I28.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I29.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I30.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I4.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I5.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I6.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I7.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C2_I8.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I11.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I12.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I13.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I14.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I17.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I18.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I19.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I20.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I21.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I22.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I23.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I24.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I28.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I29.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I30.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I4.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I5.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I6.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I7.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C3_I8.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I11.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I12.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I13.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I14.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I16.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I17.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I18.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I19.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I20.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I21.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I22.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I23.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I24.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I28.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I29.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I4.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I5.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I6.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I7.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C4_I8.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I10.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I12.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I13.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I14.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I15.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I16.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I17.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I18.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I19.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I20.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I22.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I23.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I24.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I28.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I29.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I4.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I5.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I6.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I7.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/S2_C5_I8.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/Standard_BLK_I4_Cocktail.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/Standard_BLK_I4_Standards.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/Standard_BLK_I5.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/Standard_BLK_I7.mzML</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/data/mzML/Standard_BLK_I8.mzML</file>
         </parameter>
         <parameter name="Vendor data options">
             <parameter name="Try vendor centroiding">true</parameter>
@@ -309,8 +309,8 @@
             <parameter name="Denormalize fragment scans (traps)">true</parameter>
         </parameter>
         <parameter name="Metadata file" selected="true">
-            <current_file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/config/All_Semiquant_20261027.csv</current_file>
-            <last_file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/config/All_Semiquant_20261027.csv</last_file>
+            <current_file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/config/All_Semiquant_20261027.csv</current_file>
+            <last_file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/config/All_Semiquant_20261027.csv</last_file>
         </parameter>
         <parameter name="Extract sample metadata" selected="false">
             <parameter name="Overwrite existing values">true</parameter>
@@ -325,7 +325,7 @@
     </batchstep>
     <batchstep method="io.github.mzmine.modules.io.import_spectral_library.SpectralLibraryImportModule" module_name="Import spectral library" parameter_version="1">
         <parameter name="Spectral library files">
-            <file>/stor/work/Sedio/user_directories/dlf2493/2026_Chem_Ecol_Projects/pipeline/libraries/UT_Austin_in_house_V3_mixRT_20261116.json</file>
+            <file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/libraries/UT_Austin_in_house_V3_mixRT_20261118.json</file>
         </parameter>
     </batchstep>
     <batchstep method="io.github.mzmine.modules.dataprocessing.featdet_massdetection.MassDetectionModule" module_name="Mass detection" parameter_version="1">
@@ -347,7 +347,7 @@
         <parameter name="Denormalize fragment scans (traps)">true</parameter>
         <parameter name="Mass detector" selected_item="Factor of lowest signal">
             <module name="Factor of lowest signal">
-                <parameter name="Noise factor">100.0</parameter>
+                <parameter name="Noise factor">50</parameter>
             </module>
             <module name="Auto">
                 <parameter name="Noise level">1000.0</parameter>
@@ -513,7 +513,7 @@
         <parameter name="Min ratio of peak top/edge">2.5</parameter>
         <parameter name="Peak duration range (min/mobility)">
             <min>0.0</min>
-            <max>2.0</max>
+            <max>2</max>
         </parameter>
         <parameter name="Minimum scans (data points)">4</parameter>
     </batchstep>
@@ -545,12 +545,12 @@
             </module>
         </parameter>
     </batchstep>
-    <batchstep method="io.github.mzmine.modules.dataprocessing.align_join.JoinAlignerModule" module_name="Join aligner" parameter_version="1">
+        <batchstep method="io.github.mzmine.modules.dataprocessing.align_join.JoinAlignerModule" module_name="Join aligner" parameter_version="1">
         <parameter name="Feature lists" type="BATCH_LAST_FEATURELISTS"/>
         <parameter name="Feature list name">Aligned feature list</parameter>
         <parameter name="m/z tolerance (sample-to-sample)">
             <absolutetolerance>0.0015</absolutetolerance>
-            <ppmtolerance>5.0</ppmtolerance>
+            <ppmtolerance>10</ppmtolerance>
         </parameter>
         <parameter name="Weight for m/z">3.0</parameter>
         <parameter name="Retention time tolerance" unit="MINUTES">0.5</parameter>
@@ -781,23 +781,6 @@
             </parameter>
         </parameter>
     </batchstep>
-    <batchstep method="io.github.mzmine.modules.dataprocessing.group_compoundgrouper.CompoundGrouperModule" module_name="Compound grouping (beta)" parameter_version="1">
-        <parameter name="Feature lists" type="BATCH_LAST_FEATURELISTS"/>
-        <parameter name="Strategy" selected_item="simple_iin_correlation">
-            <module name="simple_iin_correlation">
-                <parameter name="m/z tolerance (intra-sample)">
-                    <absolutetolerance>0.0015</absolutetolerance>
-                    <ppmtolerance>5.0</ppmtolerance>
-                </parameter>
-                <parameter name="RT tolerance" unit="MINUTES">0.04</parameter>
-                <parameter name="Min network density">0.4</parameter>
-            </module>
-        </parameter>
-        <parameter name="Representative row" selected_item="prefer_annotated">
-            <module name="prefer_annotated"/>
-            <module name="ion_type_ranking"/>
-        </parameter>
-    </batchstep>
     <batchstep method="io.github.mzmine.modules.dataprocessing.id_lipidid.annotation_modules.LipidAnnotationModule" module_name="Lipid Annotation" parameter_version="3">
         <parameter name="Feature lists" type="BATCH_LAST_FEATURELISTS"/>
         <parameter name="Lipid analysis type">lc_reversed_phase</parameter>
@@ -1023,7 +1006,7 @@
     <batchstep method="io.github.mzmine.modules.dataprocessing.id_spectral_library_match.SpectralLibrarySearchModule" module_name="Spectral library search" parameter_version="3">
         <parameter name="Spectral libraries" type="ALL_IMPORTED"/>
         <parameter name="Feature lists" type="BATCH_LAST_FEATURELISTS"/>
-        <parameter name="Merge &amp; select fragment scans" selected_item="simple_merged">
+        <parameter name="Merge &amp; select fragment scans" selected_item="preset_merged">
             <module name="simple_merged">
                 <parameter name="Presets">representative_scans</parameter>
                 <parameter name="Merging m/z tolerance">
@@ -1040,7 +1023,7 @@
                 <parameter name="Merge">
                     <selected>across_samples</selected>
                 </parameter>
-                <parameter name="Intensity merge mode">MAXIMUM</parameter>
+                <parameter name="Intensity merge mode">SUMMED</parameter>
             </module>
             <module name="input_scans">
                 <parameter name="Select input scans">most_intense_across_samples</parameter>
@@ -1249,7 +1232,7 @@
             </module>
             <module name="MS2Deepscore">
                 <parameter name="MS2Deepscore model">
-                    <current_file>/stor/work/Sedio/software/mzmine/external_resources/models/ms2deepscore/ms2deepscore_model_java.pt</current_file>
+                    <current_file relative_path="../../../../software/mzmine/external_resources/models/ms2deepscore/ms2deepscore_model_java.pt">/stor/work/Sedio/software/mzmine/external_resources/models/ms2deepscore/ms2deepscore_model_java.pt</current_file>
                     <last_file>/stor/work/Sedio/software/mzmine/external_resources/models/ms2deepscore/ms2deepscore_model_java.pt</last_file>
                 </parameter>
                 <parameter name="Merge &amp; select fragment scans" selected_item="simple_merged">
@@ -1457,7 +1440,7 @@
     <batchstep method="io.github.mzmine.modules.dataprocessing.group_metacorrelate.export.ExportCorrAnnotationModule" module_name="Export feature networks to csv" parameter_version="1">
         <parameter name="Feature lists" type="BATCH_LAST_FEATURELISTS"/>
         <parameter name="Filename">
-            <current_file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/mzmine_out/LCMS_Analysis_Standard_Cocktail_V3_feature_networks.csv</current_file>
+            <current_file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/LCMS_Analysis_Standard_Cocktail_V3_feature_networks.csv</current_file>
         </parameter>
         <parameter name="Export row relationships">
             <item>Ion Identity</item>
@@ -1465,8 +1448,6 @@
             <item>MS1 shape correlation</item>
             <item>MS2 (modified) cosine</item>
             <item>MS2 neutral loss cosine</item>
-            <item>MS2Deepscore</item>
-            <item>DreaMS</item>
         </parameter>
         <parameter name="Combine to one file">true</parameter>
         <parameter name="Export IIN edges">true</parameter>
@@ -1475,12 +1456,29 @@
     <batchstep method="io.github.mzmine.modules.io.export_network_graphml.NetworkGraphMlExportModule" module_name="Export spectral networks to graphml (FBMN/IIMN)" parameter_version="1">
         <parameter name="Feature lists" type="BATCH_LAST_FEATURELISTS"/>
         <parameter name="Filename">
-            <current_file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/mzmine_out/LCMS_Analysis_Standard_Cocktail_V3_mzmine_networking.graphml</current_file>
+            <current_file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/LCMS_Analysis_Standard_Cocktail_V3_mzmine_networking.graphml</current_file>
+        </parameter>
+    </batchstep>
+    <batchstep method="io.github.mzmine.modules.dataprocessing.group_compoundgrouper.CompoundGrouperModule" module_name="Compound grouping (beta)" parameter_version="1">
+        <parameter name="Feature lists" type="BATCH_LAST_FEATURELISTS"/>
+        <parameter name="Strategy" selected_item="simple_iin_correlation">
+            <module name="simple_iin_correlation">
+                <parameter name="m/z tolerance (intra-sample)">
+                    <absolutetolerance>0.0015</absolutetolerance>
+                    <ppmtolerance>5.0</ppmtolerance>
+                </parameter>
+                <parameter name="RT tolerance" unit="MINUTES">0.04</parameter>
+                <parameter name="Min network density">0.4</parameter>
+            </module>
+        </parameter>
+        <parameter name="Representative row" selected_item="prefer_annotated">
+            <module name="prefer_annotated"/>
+            <module name="ion_type_ranking"/>
         </parameter>
     </batchstep>
     <batchstep method="io.github.mzmine.modules.visualization.projectmetadata.io.ProjectMetadataExportModule" module_name="Project metadata export" parameter_version="1">
         <parameter name="Metadata file">
-            <current_file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/mzmine_out/LCMS_Analysis_Standard_Cocktail_V3_metadata.csv</current_file>
+            <current_file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/LCMS_Analysis_Standard_Cocktail_V3_metadata</current_file>
         </parameter>
         <parameter name="Format">Default</parameter>
     </batchstep>
@@ -1488,7 +1486,7 @@
         <parameter name="Feature lists" type="BATCH_LAST_FEATURELISTS"/>
         <parameter name="Row selection">all_major_ions</parameter>
         <parameter name="Filename">
-            <current_file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/mzmine_out/LCMS_Analysis_Standard_Cocktail_V3_full_feature_table.csv</current_file>
+            <current_file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/LCMS_Analysis_Standard_Cocktail_V3_full_feature_table.csv</current_file>
         </parameter>
         <parameter name="Field separator">,</parameter>
         <parameter name="Identification separator">;</parameter>
@@ -1499,7 +1497,7 @@
         <parameter name="Feature lists" type="BATCH_LAST_FEATURELISTS"/>
         <parameter name="Row selection">compounds</parameter>
         <parameter name="Filename">
-            <current_file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/mzmine_out/LCMS_Analysis_Standard_Cocktail_V3_compounds.csv</current_file>
+            <current_file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/LCMS_Analysis_Standard_Cocktail_V3_compounds.csv</current_file>
         </parameter>
         <parameter name="Field separator">,</parameter>
         <parameter name="Identification separator">;</parameter>
@@ -1509,7 +1507,7 @@
     <batchstep method="io.github.mzmine.modules.io.export_features_gnps.fbmn.GnpsFbmnExportAndSubmitModule" module_name="Export molecular networking files (e.g., GNPS, FBMN, IIMN, MetGem)" parameter_version="3">
         <parameter name="Feature lists" type="BATCH_LAST_FEATURELISTS"/>
         <parameter name="Filename">
-            <current_file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/mzmine_out/LCMS_Analysis_Standard_Cocktail_V3_iimn_gnps</current_file>
+            <current_file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/LCMS_Analysis_Standard_Cocktail_V3_iimn_gnps</current_file>
         </parameter>
         <parameter name="Filter rows">MS2 OR ION IDENTITY</parameter>
         <parameter name="Merge &amp; select fragment scans" selected_item="simple_merged">
@@ -1553,7 +1551,7 @@
     <batchstep method="io.github.mzmine.modules.io.export_features_sirius.SiriusExportModule" module_name="Export for SIRIUS" parameter_version="2">
         <parameter name="Feature lists" type="BATCH_LAST_FEATURELISTS"/>
         <parameter name="Filename">
-            <current_file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/mzmine_out/LCMS_Analysis_Standard_Cocktail_V3_sirius.mgf</current_file>
+            <current_file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/LCMS_Analysis_Standard_Cocktail_V3_sirius.mgf</current_file>
         </parameter>
         <parameter name="Intensity normalization" scientific="true">no_normalization</parameter>
         <parameter name="Merge &amp; select fragment scans" selected_item="input_scans">
@@ -1602,13 +1600,13 @@
     <batchstep method="io.github.mzmine.modules.io.export_compoundAnnotations_csv.CompoundAnnotationsCSVExportModule" module_name="Export all annotations to CSV file" parameter_version="1">
         <parameter name="Feature lists" type="BATCH_LAST_FEATURELISTS"/>
         <parameter name="Filename">
-            <current_file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/mzmine_out/LCMS_Analysis_Standard_Cocktail_V3_annotations.csv</current_file>
+            <current_file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/LCMS_Analysis_Standard_Cocktail_V3_annotations.csv</current_file>
         </parameter>
         <parameter name="Top N per method">10</parameter>
     </batchstep>
     <batchstep method="io.github.mzmine.modules.batchmode.autosave.AutoSaveBatchModule" module_name="Save current batch" parameter_version="1">
         <parameter name="Save batch to" selected="true">
-            <current_file>/Users/dlforrister/Documents/Work/Research_Projects_Publications/Teaching_Material/Chemical_Ecology_2026/LCMS_Analysis_mzmine_param_sweep_2026/mzmine_out/LCMS_Analysis_Standard_Cocktail_V3_batch.mzbatch</current_file>
+            <current_file>/stor/work/Sedio/github_repos/UT_Metabolomics_Pipeline_Batch_Validation/mzmine_out/LCMS_Analysis_Standard_Cocktail_V3_batch.mzbatch</current_file>
         </parameter>
     </batchstep>
 </batch>
