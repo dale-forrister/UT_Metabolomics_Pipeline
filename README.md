@@ -11,7 +11,7 @@ samples, builds molecular networks, and annotates the features with **SIRIUS** (
 This repo provides detailed documentation for how it can be deployed and used to process metabolomics datasets  processed  in the Sedio_Lab or more generally at UT Austin's Biological Mass Spectrometry Facility.   
 The [`docs/`](docs/) walkthroughs provide more details for each step.  
 
-Most steps are run on the Biomedical Research Computing Facilities (BRFC) Rental Pod and an account in the Sedio group is requied. See thier user wiki and [Getting Started](docs/getting_started.md)**,  to learn to connect and create a step.  
+Most steps run on the UT Biomedical Research Computing Facility (BRCF) Rental Pod, and a Sedio-group account is required. See the BRCF user wiki and [Getting Started](docs/getting_started.md) to learn how to connect and set up your environment.
 
 ### This pipeline is Built on two UT Austin core facilities
 
