@@ -1,0 +1,16 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+description: >
+  One row per injection. Only Sample_Type and the file-locator column are
+  required by the pipeline; any other columns (species, traits, treatment, ...)
+  are carried through untouched into the results.
+type: object
+properties:
+  Sample_Type:
+    type: string
+    description: Sample / Blank / Standard (case-insensitive). >= 1 Blank enables blank subtraction.
+  Full_path:
+    type: string
+    description: Absolute path to the converted .mzML for this injection.
+required:
+  - Sample_Type
+  - Full_path

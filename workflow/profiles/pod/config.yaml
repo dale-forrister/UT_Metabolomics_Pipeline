@@ -1,0 +1,9 @@
+# Snakemake profile for the BRCF POD (single node).
+# Caps total mem_mb below 2x the heavy-step claim so MZmine and SIRIUS
+# (each resources: mem_mb = mem_mb_heavy) can never run concurrently.
+cores: 32
+resources:
+  - mem_mb=50000
+printshellcmds: true
+keep-going: false
+rerun-incomplete: true

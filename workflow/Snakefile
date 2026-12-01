@@ -1,0 +1,223 @@
+# UT Metabolomics Pipeline — Snakemake workflow (M1 skeleton)
+# Single project, driven by one metadata CSV/TSV.
+#   mzML (already converted)  ->  build_batch -> mzmine -> split -> sirius -> fingerprints -> merge
+#
+# Run:  snakemake --configfile workflow/config/config.yaml -j1 -p
+# Dry:  snakemake --configfile workflow/config/config.yaml -n
+#
+# Conversion (RAW->mzML) is out of scope; it lives in ms_auto_converter.
+
+import os, glob
+
+configfile: "workflow/config/config.yaml"
+
+# ---- resolve paths ---------------------------------------------------------
+REPO = os.path.dirname(workflow.basedir)          # repo root (workflow/ is one level down)
+def repo(*p): return os.path.join(REPO, *p)
+
+PROJECT   = config["project_name"]
+METADATA  = config["metadata"]
+OUTDIR    = config["outdir"]
+PATH_COL  = config["path_col"]
+RUN_SIRIUS = bool(config.get("run_sirius", True))
+
+T   = config["tools"]
+R   = config["resources"]
+P   = config["params"]
+LIM = config["limits"]
+
+PY      = T["python"]
+SIRPY   = T["sirius_python"]
+MZMINE  = T["mzmine_bin"]
+MZUSER  = T["mzmine_user"]
+SIRIUS  = T["sirius_bin"]
+LIBRARY = R["library"]
+TEMPLATE = R["mzbatch_template"] if os.path.isabs(R["mzbatch_template"]) else repo(R["mzbatch_template"])
+
+# scripts (in the repo, called by pinned interpreters)
+S_UPDATE = repo("code/mzmine_processing/update_mzmine_batch.py")
+S_CHECK  = repo("code/mzmine_processing/check_metadata.py")
+S_SPLIT  = repo("code/sirius_batch_processing/split_mgf_randomized.py")
+S_SIRRUN = repo("code/sirius_batch_processing/run_sirius_batches.sh")
+S_FINGER = repo("code/sirius_batch_processing/extract_sirius_fingerprints_V2.py")
+S_MERGE  = repo("code/sirius_batch_processing/merge_sirius_exports_V2.py")
+S_PREFLT = repo("workflow/scripts/preflight.py")
+
+# ---- derived output paths --------------------------------------------------
+MZOUT      = os.path.join(OUTDIR, "mzmine_out")
+LOGS       = os.path.join(OUTDIR, "logs")
+BATCH      = os.path.join(MZOUT, f"{PROJECT}.mzbatch")
+MZMETA     = os.path.join(MZOUT, f"{PROJECT}_mzmine_metadata.tsv")
+SIRIUS_MGF = os.path.join(MZOUT, f"{PROJECT}_sirius.mgf")
+BATCHES    = os.path.join(OUTDIR, "sirius_out", "sirius_batches")
+MERGED     = os.path.join(OUTDIR, "sirius_out", "sirius_merged")
+CHUNK_PREFIX = f"{PROJECT}_sirius_chunk"
+
+MEM = int(config.get("mem_mb_heavy", 48000))
+
+# backup (optional, runs last)
+BK         = config.get("backup", {}) or {}
+BACKUP_ON  = bool(BK.get("enabled", False))
+OUTDIR_NAME = os.path.basename(os.path.normpath(OUTDIR))   # e.g. <Project>_mzmine_sirius
+
+# ---- preflight gate (runs once, before any job) ----------------------------
+onstart:
+    shell(
+        f"{PY} {S_PREFLT} "
+        f"--metadata {METADATA} "
+        f"--mzmine-bin {MZMINE} --mzmine-user {MZUSER} --sirius-bin {SIRIUS} "
+        f"--max-files {LIM['max_files']} "
+        + ("--allow-large " if LIM.get("allow_large") else "")
+        + ("--run-sirius " if RUN_SIRIUS else "")
+    )
+
+# ---- final targets ---------------------------------------------------------
+# End of the compute pipeline (merge output, or just MZmine if run_sirius=false)
+PIPELINE_END = os.path.join(MERGED, "fingerprints.tsv") if RUN_SIRIUS else SIRIUS_MGF
+BACKUP_SENTINEL = os.path.join(LOGS, ".backup_done")
+
+rule all:
+    input: BACKUP_SENTINEL if BACKUP_ON else PIPELINE_END
+
+# ---- 1. build the MZmine batch from the metadata ---------------------------
+rule build_batch:
+    input:
+        metadata = METADATA,
+        template = TEMPLATE,
+        library  = LIBRARY,
+    output:
+        batch = BATCH,
+        meta  = MZMETA,
+    log: os.path.join(LOGS, "build_batch.log")
+    shell:
+        r"""
+        mkdir -p {MZOUT} {LOGS}
+        {PY} {S_UPDATE} \
+          --mzbatch {input.template} \
+          --metadata {input.metadata} \
+          --output_dir {MZOUT} \
+          --project_name {PROJECT} \
+          --path_col {PATH_COL} \
+          --library {input.library} \
+          --mzmine_metadata {output.meta} > {log} 2>&1
+        """
+
+# ---- 2. run MZmine ---------------------------------------------------------
+rule mzmine:
+    input:
+        batch = BATCH,
+    output:
+        mgf = SIRIUS_MGF,
+    params:
+        heap = P["heap"],
+        tmp  = P["mzmine_tmp"],
+    resources:
+        mem_mb = MEM,
+    log: os.path.join(LOGS, "mzmine_run.log")
+    shell:
+        r"""
+        mkdir -p {params.tmp} {LOGS}
+        # MZmine's temp dir is set in ~/.mzmine/.mzconfig (NOT -Djava.io.tmpdir)
+        if [ -f "$HOME/.mzmine/.mzconfig" ]; then
+          sed -i -E 's#(<parameter name="Temporary file directory">)[^<]*(</parameter>)#\1{params.tmp}\2#' \
+            "$HOME/.mzmine/.mzconfig" || true
+        fi
+        export _JAVA_OPTIONS='-Xmx{params.heap}'
+        {MZMINE} -b {input.batch} -user {MZUSER} > {log} 2>&1
+        """
+
+# ---- 3. split the SIRIUS MGF (<=max_features -> single chunk = whole file) --
+rule split_mgf:
+    input:
+        mgf = SIRIUS_MGF,
+    output:
+        sentinel = os.path.join(BATCHES, ".split_done"),
+    params:
+        mf   = P["max_features"],
+        seed = P["seed"],
+        dc2  = "--drop-charge2" if P.get("drop_charge2") else "",
+    log: os.path.join(LOGS, "split_mgf.log")
+    shell:
+        r"""
+        mkdir -p {BATCHES}
+        {PY} {S_SPLIT} \
+          -i {input.mgf} \
+          -o {BATCHES} \
+          --max-features {params.mf} \
+          --prefix {CHUNK_PREFIX} \
+          {params.dc2} --seed {params.seed} > {log} 2>&1
+        touch {output.sentinel}
+        """
+
+# ---- 4. run SIRIUS over every chunk (resumable via per-chunk .done) ---------
+rule sirius:
+    input:
+        sentinel = os.path.join(BATCHES, ".split_done"),
+    output:
+        sentinel = os.path.join(OUTDIR, "sirius_out", ".sirius_done"),
+    params:
+        cores = P["cores"],
+    resources:
+        mem_mb = MEM,
+    log: os.path.join(LOGS, "sirius_run.log")
+    shell:
+        r"""
+        bash {S_SIRRUN} \
+          --input-dir {BATCHES} \
+          --prefix {CHUNK_PREFIX} \
+          --sirius-bin {SIRIUS} \
+          --cores {params.cores} > {log} 2>&1
+        touch {output.sentinel}
+        """
+
+# ---- 5a. export fingerprints (needs PySirius -> sirius_python) --------------
+rule fingerprints:
+    input:
+        sentinel = os.path.join(OUTDIR, "sirius_out", ".sirius_done"),
+    output:
+        sentinel = os.path.join(OUTDIR, "sirius_out", ".fingerprints_done"),
+    params:
+        port = P["sirius_port"],
+    log: os.path.join(LOGS, "fingerprints.log")
+    shell:
+        r"""
+        {SIRPY} {S_FINGER} \
+          --projects-root {BATCHES} \
+          --sirius-path {SIRIUS} \
+          --port {params.port} > {log} 2>&1
+        touch {output.sentinel}
+        """
+
+# ---- 5b. merge per-chunk summaries + fingerprints --------------------------
+rule merge:
+    input:
+        sentinel = os.path.join(OUTDIR, "sirius_out", ".fingerprints_done"),
+    output:
+        fingerprints = os.path.join(MERGED, "fingerprints.tsv"),
+    log: os.path.join(LOGS, "merge.log")
+    shell:
+        r"""
+        mkdir -p {MERGED}
+        {PY} {S_MERGE} --root {BATCHES} --out {MERGED} > {log} 2>&1
+        """
+
+# ---- 6. back up the whole project folder to Box (optional, last) -----------
+# rclone copy is additive (never deletes on Box) and incremental. Destination:
+#   <remote>/<basename(outdir)>
+rule backup:
+    input:
+        PIPELINE_END,
+    output:
+        sentinel = BACKUP_SENTINEL,
+    params:
+        rclone = BK.get("rclone_bin", "rclone"),
+        remote = BK.get("remote", ""),
+        extra  = BK.get("extra_args", ""),
+        name   = OUTDIR_NAME,
+    log: os.path.join(LOGS, "backup.log")
+    shell:
+        r"""
+        {params.rclone} copy {OUTDIR} {params.remote}/{params.name} \
+          --progress {params.extra} > {log} 2>&1
+        touch {output.sentinel}
+        """

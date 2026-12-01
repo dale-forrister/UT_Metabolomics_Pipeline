@@ -1,0 +1,57 @@
+# UT Metabolomics Pipeline — run configuration
+# Single project, driven entirely by one metadata CSV/TSV.
+# A student edits the top block (project_name / metadata / outdir) and runs:
+#     bash run.sh            # (wrapper that calls the pinned snakemake)
+# Everything below "tools:" is set once by the lab and rarely changes.
+
+# ---- per-run (edit these) --------------------------------------------------
+project_name: Cooks_Branch
+metadata:     /stor/work/Sedio/user_directories/dlf2493/2026_Chem_Ecol_Projects/Cooks_Branch_mzmine_sirius/metadata/Metadata_CBR.txt
+outdir:       /stor/work/Sedio/user_directories/dlf2493/2026_Chem_Ecol_Projects/Cooks_Branch_mzmine_sirius
+path_col:     Full_path          # metadata column holding the absolute .mzML path
+run_sirius:   true               # false = stop after MZmine (feature table + sirius.mgf)
+
+# ---- tools: pinned by absolute path (NEVER trust $PATH) --------------------
+# Update a version by installing it in /stor/work/Sedio/software and changing the path here.
+tools:
+  mzmine_bin:    /stor/work/Sedio/software/mzmine_41090/bin/mzmine
+  mzmine_user:   /stor/home/dlf2493/.mzmine/users/dale.forrister.mzuser
+  sirius_bin:    /stor/work/Sedio/software/sirius_6.5.4/bin/sirius
+  # ONE shared, conda-free venv (system python 3.12) holding snakemake + pandas + PySirius.
+  # Built once in the group software folder; users reference it by path, install nothing.
+  python:        /stor/work/Sedio/software/ut_metabolomics_venv/bin/python
+  sirius_python: /stor/work/Sedio/software/ut_metabolomics_venv/bin/python
+
+# ---- resources (lab defaults) ---------------------------------------------
+resources:
+  mzbatch_template: resources/mzbatch/UT_orbitrap_pos_normal_v1.mzbatch      # relative to repo root; validated (see resources/mzbatch/README.md)
+  library:          /stor/work/Sedio/user_directories/dlf2493/2026_Chem_Ecol_Projects/pipeline/libraries/UT_Austin_in_house_V3_mixRT_20261116.json
+
+# ---- parameters ------------------------------------------------------------
+params:
+  heap:         48G                # MZmine/SIRIUS JVM -Xmx
+  cores:        32
+  max_features: 10000              # SIRIUS split size; <= this -> a single chunk (whole file)
+  drop_charge2: true
+  seed:         42
+  mzmine_tmp:   /ssd1/mzmine_tmp_chemecol   # fast scratch; set into ~/.mzmine/.mzconfig at runtime
+  sirius_port:  8888               # SIRIUS REST port for fingerprint export (one server per port)
+
+# ---- preflight limits ------------------------------------------------------
+limits:
+  max_files:   250                 # warn above this; UV-containing files OOM MZmine past ~250
+  allow_large: false               # true = proceed past the >250 warning anyway
+
+# ---- memory scheduling (so heavy steps never run concurrently) -------------
+mem_mb_heavy: 48000                # MZmine and SIRIUS each claim this; see profiles/pod/config.yaml
+
+# ---- backup to Box (optional, runs last) -----------------------------------
+# When enabled, rclone-copies the whole project folder (outdir) to:
+#     <remote>/<basename(outdir)>
+# e.g. UT_Box:2026_Chem_Ecol_Projects/Dale_Panama_Wood_Decomposition_mzmine_sirius
+# 'copy' is additive (never deletes on Box) and incremental (re-runs only upload new files).
+backup:
+  enabled:    false
+  rclone_bin: /stor/work/Sedio/conda_envs/mzmine_processing/bin/rclone
+  remote:     UT_Box:2026_Chem_Ecol_Projects      # destination base; project folder name is appended
+  extra_args: "--transfers 8 --checkers 16"
